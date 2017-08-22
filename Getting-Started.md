@@ -38,7 +38,7 @@ $ cp config/credentials.example.json config/credentials.json
 
 In the newly created `credentials.json` file, change the `email` and `password` properties with your Screeps credentials.  The `serverPassword`, `token`, and `gzip` options are only for private servers that support them.  If you are uploading to the public Screeps server, you should delete these fields from your credentials file.
 
-See [Configuration](#configuration) for more in-depth info on configuration options.
+See [[Configuration|Configuration]] for more in-depth info on configuration options.
 
 ## Running the compiler
 
