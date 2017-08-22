@@ -29,7 +29,7 @@ $ npm install
 
 Create a copy of `config/credentials.example.json` and rename it to `config/credentials.json`.
 
-**WARNING:** This files contains your secret credentials. **DO NOT** commit it into your repository!
+**WARNING:** This file contains your secret credentials. **DO NOT** commit it into your repository!
 
 ```bash
 # config/credentials.json
