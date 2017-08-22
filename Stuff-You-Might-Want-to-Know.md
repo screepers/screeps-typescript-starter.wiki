@@ -1,4 +1,4 @@
-The following page contains assorted tips you can use while using this starter kit, or even tips on TypeScript and/or Screeps in general.
+The following page contains assorted tips to help you use this starter kit, or even tips about TypeScript and/or Screeps in general.
 
 ## Sample codes
 
