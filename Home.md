@@ -1,4 +1,4 @@
-# Welcome to the screeps-typescript-starter wiki!
+## Welcome to the screeps-typescript-starter wiki!
 
 **screeps-typescript-starter** is a starter kit for building [Screeps](https://screeps.com/) AIs in [TypeScript](http://www.typescriptlang.org/).
 It is based on [the original starter kit](https://github.com/MarkoSulamagi/Screeps-typescript-sample-project) by [Marko Sulamägi](https://github.com/MarkoSulamagi), but with extra tools for easy compiling/deploying of scripts to the Screeps server, as well as a base framework for running tests.
@@ -22,3 +22,9 @@ To get started, [download a zipped copy](https://github.com/screepers/screeps-ty
 ```bash
 $ git clone https://github.com/screepers/screeps-typescript-starter.git
 ```
+
+## Table of Contents
+
+* [[Home|Home]]
+* [[Getting Started|Getting-Started]]
+* [[Configuration|Configuration]]
