@@ -28,4 +28,4 @@ $ git clone https://github.com/screepers/screeps-typescript-starter.git
 * [[Home|Home]]
 * [[Getting Started|Getting-Started]]
 * [[Configuration|Configuration]]
-* [[Useful Tips|Useful-Tips]]
+* [[Stuff You Might Want to Know|Stuff-You-Might-Want-to-Know]]
