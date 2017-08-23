@@ -3,7 +3,7 @@ The following page contains assorted tips to help you use this starter kit, or e
 ## Table of Contents
 
 * [Sample codes](#sample-codes)
-* [`--strict` mode](#strict-mode)
+* [`--strict` mode](#--strict-mode)
 
 ## Sample codes
 
