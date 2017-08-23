@@ -1,6 +1,15 @@
 This project is configured in two places. `config/` is for deployment configuration, and contains your screeps login credentials along with other options.
 `src/config/` contains a file you can use to configure your runtime Screeps code.
 
+## Table of contents
+
+* [Runtime config](#runtime-config)
+* [Deployment / Compiling configuration](#deployment--compiling-configuration)
+  * [Environment](#environment)
+  * [Build toggles / deployment-dependent variables](#build-toggles--deployment-dependent-variables)
+  * [Additional Options](#additional-options)
+  * [Change the upload branch](#change-the-upload-branch)
+
 ## Runtime config
 
 You can use the configuration variables in `src/config` by importing the file:
