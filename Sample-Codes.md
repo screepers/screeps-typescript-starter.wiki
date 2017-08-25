@@ -1,3 +1,9 @@
+This starter kit includes a bit of sample code to get you started. Feel free to build upon this as you please, but if you don't want to use them, you can remove everything from within the `src/` directory and start from scratch.
+
+When starting from scratch, make sure a `main.ts` file exists with a `loop()` function. This is necessary in order to run the game loop.
+
+**Source:** http://support.screeps.com/hc/en-us/articles/204825672-New-main-loop-architecture
+
 ## Logger
 
 We've also included a sample library for detailed logging (`src/lib/logger`), with support for log levels and sourcemaps. If your code is committed to a source control (like GitHub or GitLab) it can also generate a link back to your repository with the appropriate line marked. Code has to be committed at build time and pushed to remote at run time for this to work correctly.
