@@ -27,5 +27,6 @@ $ git clone https://github.com/screepers/screeps-typescript-starter.git
 
 * [[Home|Home]]
 * [[Getting Started|Getting-Started]]
+* [[Project Structure|Project-Structure]]
 * [[Configuration|Configuration]]
 * [[Stuff You Might Want to Know|Stuff-You-Might-Want-to-Know]]
