@@ -23,10 +23,4 @@ To get started, [download a zipped copy](https://github.com/screepers/screeps-ty
 $ git clone https://github.com/screepers/screeps-typescript-starter.git
 ```
 
-## Table of Contents
-
-* [[Home|Home]]
-* [[Getting Started|Getting-Started]]
-* [[Project Structure|Project-Structure]]
-* [[Configuration|Configuration]]
-* [[Stuff You Might Want to Know|Stuff-You-Might-Want-to-Know]]
+Extract it somewhere, and [[let's get started|Getting-Started]]!
