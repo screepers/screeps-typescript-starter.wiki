@@ -25,7 +25,9 @@ or, for npm:
 $ npm install
 ```
 
-## Configuring Screeps Credentials
+## Initial configuration
+
+### Configuring Screeps credentials
 
 Create a copy of `config/credentials.example.json` and rename it to `config/credentials.json`.
 
@@ -37,6 +39,19 @@ $ cp config/credentials.example.json config/credentials.json
 ```
 
 In the newly created `credentials.json` file, change the `email` and `password` properties with your Screeps credentials.  The `serverPassword`, `token`, and `gzip` options are only for private servers that support them.  If you are uploading to the public Screeps server, you should delete these fields from your credentials file.
+
+### Changing the upload branch
+
+Go to `config/config.dev.ts`, and you'll find the following lines:
+
+```ts
+const credentials: Credentials = require("./credentials.json");
+credentials.branch = "starter";
+```
+
+Change the `credentials.branch` property you want to initially build and upload to, e.g. `"default"`. Note that due to the Screeps API limitations, you still have to create a branch with a matching name in the Screeps client by cloning an existing branch. The compiler will yell at you when you forgot to do so.
+
+### Advanced configuration
 
 See [[Configuration|Configuration]] for more in-depth info on configuration options.
 
