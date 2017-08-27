@@ -1,4 +1,14 @@
-[TODO: Explain the folders + what they mean.]
+This project consists of four folders:
+
+* `config/` - where deployment configuration options are set.
+* `libs/` - contains custom Webpack plugins that we use for building.
+* `src/` - where your code lives!
+* `test/` - base directory for testing frameworks (**NOTE:** *Testing support is still a work-in-progress.*)
+
+Inside the `src/` folder, we've laid out some folders to help you better organise your project:
+
+* `lib/` - This folder is to store external third-party TypeScript code that you want compiled into your codebase. Usually you want to put project folders and/or git submodules of external TypeScript libraries for Screeps here.
+* `snippets/`- This folder contains external codes that you want to save to your projects, but don't want compiled or linted. For example, you'll want to put external non-TypeScript libraries like `screeps_astar.js` to this folder.
 
 ## Sample code
 
