@@ -18,7 +18,9 @@ When starting from scratch, make sure a `main.ts` file exists with a `loop()` fu
 
 **Source:** http://support.screeps.com/hc/en-us/articles/204825672-New-main-loop-architecture
 
-## Logger
+## Sample libraries
+
+### Logger
 
 We've also included a sample library for detailed logging (`src/lib/logger`), with support for log levels and sourcemaps. If your code is committed to a source control (like GitHub or GitLab) it can also generate a link back to your repository with the appropriate line marked. Code has to be committed at build time and pushed to remote at run time for this to work correctly.
 
@@ -33,7 +35,7 @@ log.showSource = false;
 log.showTick = false;
 ```
 
-### Notes
+#### Notes
 
 * At the moment, the source maps feature doesn't work in Simulation mode, since Simulation mode does a lot of evals with scripts.
 * As a side effect of changing the project to webpack, the built-in URL template is no longer automatically configured. Currently it is hardcoded to work with GitHub and GitLab. If you use Bitbucket, replace `LOG_VSC_URL_TEMPLATE` on your `config.ts` with this:
