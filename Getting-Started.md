@@ -7,7 +7,7 @@ By far, the easiest and quickest way to get started with TypeScript development 
 
 We'll assume you have already downloaded/cloned the starter kit.
 
-* [Node.js](https://nodejs.org/en/) (latest LTS is recommended)
+* [Node.js](https://nodejs.org/en/) (v6.0.0+)
 * [Typings](https://github.com/typings/typings)
 * [Yarn](https://yarnpkg.com/en/) - Optional. You can use `npm` if you don't want to, but this is for your own sanity.
 
