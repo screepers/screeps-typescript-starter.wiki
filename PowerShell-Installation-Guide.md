@@ -4,12 +4,12 @@
 
 PowerShell < 5.0:
 
-```powershell
-(new-object Net.WebClient).DownloadString('http://bit.ly/2z2QDJI') | iex; New-ScreepsTypeScriptSetup
+```
+PS> (new-object Net.WebClient).DownloadString('http://bit.ly/2z2QDJI') | iex; New-ScreepsTypeScriptSetup
 ```
 
 PowerShell 5.0+:
 
-```powershell
-curl http://bit.ly/2z2QDJI | iex; New-ScreepsTypeScriptSetup
+```
+PS> curl http://bit.ly/2z2QDJI | iex; New-ScreepsTypeScriptSetup
 ```
